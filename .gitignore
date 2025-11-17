@@ -6,3 +6,4 @@ crash.*.log
 terraform.tfvars
 terraform.tfvars.json
 
+.terraform.lock.hcl
